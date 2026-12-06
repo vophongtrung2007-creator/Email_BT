@@ -1,0 +1,17 @@
+C:\HOCNAM2\NT106\Email\Email\bin\Debug\net10.0-windows\Email.exe
+C:\HOCNAM2\NT106\Email\Email\bin\Debug\net10.0-windows\Email.deps.json
+C:\HOCNAM2\NT106\Email\Email\bin\Debug\net10.0-windows\Email.runtimeconfig.json
+C:\HOCNAM2\NT106\Email\Email\bin\Debug\net10.0-windows\Email.dll
+C:\HOCNAM2\NT106\Email\Email\bin\Debug\net10.0-windows\Email.pdb
+C:\HOCNAM2\NT106\Email\Email\obj\Debug\net10.0-windows\Email.Form1.resources
+C:\HOCNAM2\NT106\Email\Email\obj\Debug\net10.0-windows\Email.csproj.GenerateResource.cache
+C:\HOCNAM2\NT106\Email\Email\obj\Debug\net10.0-windows\Email.GeneratedMSBuildEditorConfig.editorconfig
+C:\HOCNAM2\NT106\Email\Email\obj\Debug\net10.0-windows\Email.AssemblyInfoInputs.cache
+C:\HOCNAM2\NT106\Email\Email\obj\Debug\net10.0-windows\Email.AssemblyInfo.cs
+C:\HOCNAM2\NT106\Email\Email\obj\Debug\net10.0-windows\Email.csproj.CoreCompileInputs.cache
+C:\HOCNAM2\NT106\Email\Email\obj\Debug\net10.0-windows\Email.dll
+C:\HOCNAM2\NT106\Email\Email\obj\Debug\net10.0-windows\refint\Email.dll
+C:\HOCNAM2\NT106\Email\Email\obj\Debug\net10.0-windows\Email.pdb
+C:\HOCNAM2\NT106\Email\Email\obj\Debug\net10.0-windows\Email.genruntimeconfig.cache
+C:\HOCNAM2\NT106\Email\Email\obj\Debug\net10.0-windows\ref\Email.dll
+C:\HOCNAM2\NT106\Email\Email\obj\Debug\net10.0-windows\Email.csproj.Up2Date
